@@ -1,0 +1,898 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PRAVEENA'S - Portfolio</title>
+  <meta name="PRAVEENA" content="Professional portfolio template. Replace placeholders with your details." />
+
+  <!-- Simple reset + modern base styles -->
+  <style>
+    :root{
+      --bg:#0f1724; /* dark */
+      --card:#0b1220;
+      --muted:#def0ff;
+      --accent:#f0c2de;
+      --glass: rgba(255,255,255,0.04);
+      --radius:14px;
+      --maxw:1100px;
+      color-scheme: dark;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,var(--bg),#071022);color:#dfeff6}
+    a{color:var(--accent);text-decoration:none}
+    .container{max-width:var(--maxw);margin:40px auto;padding:24px}
+
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .avatar{width:60px;height:60px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#7ce3ff);display:flex;align-items:center;justify-content:center;font-weight:700;color:#012;}
+    .nav{display:flex;gap:14px;align-items:center}
+    .btn{background:var(--glass);padding:10px 14px;border-radius:10px;border:1px solid rgba(255,255,255,0.03);cursor:pointer}
+
+    main{margin-top:28px}
+    .grid{display:grid;grid-template-columns:1fr 340px;gap:24px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:var(--radius);padding:18px;border:1px solid rgba(255,255,255,0.03)}
+
+    /* Hero */
+    .hero{display:flex;flex-direction:column;gap:12px}
+    h1{margin:0;font-size:28px}
+    p.lead{margin:0;color:var(--muted)}
+
+    /* skills */
+    .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+    .skill{background:rgba(255,255,255,0.03);padding:8px 10px;border-radius:10px;font-size:13px}
+
+    /* project list */
+    .projects{display:flex;flex-direction:column;gap:12px;margin-top:12px}
+    .project{display:flex;flex-direction:column;gap:8px;padding:12px;border-radius:12px;background:linear-gradient(90deg, rgba(255,255,255,0.012), rgba(255,255,255,0.008));border:1px solid rgba(255,255,255,0.02)}
+    .project .meta{font-size:13px;color:var(--muted)}
+    .tags{display:flex;gap:8px;flex-wrap:wrap}
+
+    /* side column */
+    .side .contact-info{display:flex;flex-direction:column;gap:8px}
+    .contact-item{display:flex;gap:10px;align-items:center}
+    .divider{height:1px;background:rgba(255,255,255,0.02);margin:12px 0;border-radius:2px}
+
+    footer{text-align:center;color:var(--muted);margin-top:28px;padding:18px}
+
+    /* responsive */
+    @media (max-width:980px){
+      .grid{grid-template-columns:1fr}
+      .side{order:2}
+    }
+
+    /* small extras */
+    .chip{padding:6px 8px;background:rgba(255,255,255,0.02);border-radius:8px;font-size:13px}
+    .projects .project .actions{display:flex;gap:8px}
+
+    /* floating action */
+    .top-btn{position:fixed;right:18px;bottom:18px;background:var(--accent);color:#012;padding:10px 12px;border-radius:999px;box-shadow:0 10px 30px rgba(79,187,239,0.12);border:none}
+
+    /* subtle animations */
+    .fade-up{opacity:0;transform:translateY(8px);animation:fadeUp .6s ease forwards}
+    @keyframes fadeUp{to{opacity:1;transform:none}}
+
+    .avatar {
+  width: 80px; /* adjust as needed */
+  height: 80px;
+  border-radius: 50%;
+  overflow: hidden; /* ensures image stays inside circle */
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* ensures the image fills the circle */
+  display: block;
+}
+
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="fade-up" style="animation-delay:0.05s">
+      <div class="brand">
+        <div class="avatar">
+        <img src="pravi.jpg" alt="Praveena" />
+        </div>
+
+        <!-- <div class="avatar"></div> -->
+        <div>
+          <div style="font-weight:700">PRAVEENA</div>
+          <div style="font-size:13px;color:var(--muted)">• Madurai</div>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="primary">
+        <a class="btn" href="#projects">Projects</a>
+        <a class="btn" href="#certification">Certifications</a>
+        <a class="btn" href="#about">About Me</a>
+        <a class="btn" href="#contact-info">Contact</a>
+        <a class="btn" href="#resume">Resume</a>
+        <button class="btn" id="themeToggle" title="Toggle theme">Toggle</button>
+      </nav>
+
+    </header>
+
+    <main>
+      <!-- <div class="grid"> -->
+        <!-- Left column: main content -->
+        <section>
+          <div class="card hero fade-up" style="animation-delay:0.08s">
+            <h1>Hi I’m <span id="placeholder-name">PRAVEENA S</span></h1>
+            <p class="lead">Final-year B.Tech student in Artificial Intelligence and Data Science, passionate about solving real-world problems through machine learning, data analytics, and software development.</p>
+
+            <div class="skills" aria-hidden>
+              <!-- Replace these with your actual skills -->
+              <div class="skill">Java</div>
+              <div class="skill">Data Structure and Algorithms</div>
+              <div class="skill">Python</div>
+              <div class="skill">HTML &amp; CSS</div>
+              <div class="skill">n8n</div>
+              <div class="skill">JavaScript</div>
+              <div class="skill">Excel</div>
+              <div class="skill">SQL</div>
+              <div class="skill">DBMS</div>
+            </div>
+
+            <div style="margin-top:14px;display:flex;gap:10px">
+              <a class="btn" href="#projects">See projects</a>
+              <a class="btn" href="#contact-info">Get in touch</a>
+            </div>
+          </div>
+
+          <div id="projects" class="card projects fade-up" style="margin-top:18px;animation-delay:0.11s">
+            <h3 style="margin:0">Projects</h3>
+
+
+            <!-- Project 1 -->
+             <article class="project">
+              <div style="display:flex;justify-content:space-between;align-items:center">
+                <strong>Website for Nakshtra Bharat Gas</strong>
+                <span class="chip">Personal</span>
+              </div>
+              <div class="meta">I designed and developed a responsive and user-friendly website for Nakshtra Bharat Gas Agency, aimed at providing customers with an easy way to explore services, contact details, and location information. The website includes multiple pages covering the agency’s services, achievements, and customer support details. I implemented features such as a clean UI, embedded Google Maps for location, and optimized layouts for both desktop and mobile devices. The project highlights my skills in front-end development (HTML, CSS, JavaScript), responsive design, and building practical business websites that enhance accessibility and customer engagement.</div>
+              <div class="tags">
+                <small class="meta" style="display:block; margin-top:6px;">Tech:</small>
+                <div class="skill">HTML5</div>
+                <div class="skill">CSS3</div>
+                <div class="skill">Java Script</div>
+              </div>
+              
+              <div class="tags">
+                <small class="meta" style="display:block; margin-top:6px;">Design:</small>
+                <div class="skill">Google Maps API</div>
+                <div class="skill">Responsive Web Design</div>
+              </div>
+              
+                <small class="meta" style="display:block; margin-top:6px;">Key Features:</small>
+                  <ul style="margin:4px 0 0 16px; padding:0;">
+                  <li>Homepage with clear introduction and quick navigation links.</li>
+                  <li>Service Pages detailing gas connection services, refills, and support.</li>
+                  <li>About & Achievements Section to showcase credibility and trust.</li>
+                  <li>Google Maps Integration for customers to easily find the agency location.</li>
+                  <li>Responsive Design optimized for desktops, tablets, and mobile devices.</li>
+                  <li>Animations & Interactive Elements for better user engagement.</li>
+                  <li>Contact Form & Support Information for customer queries.</li>
+                  </ul>
+
+                <div class="actions" style="margin-top:8px">
+                <a class="btn" href="https://praveena2804.github.io/Nakshtra_Website/">GitHub Link:</a>
+                <!-- <a class="btn" href="#">Screenshots</a> -->
+              </div>
+                 
+            </article>
+
+
+            <!-- Project 2 -->
+
+            <article class="project">
+              <div style="display:flex;justify-content:space-between;align-items:center">
+                <strong>Crack Kit</strong>
+                <span class="chip">Personal</span>
+              </div>
+              <div class="meta">I developed Crack Kit, a comprehensive preparation toolkit designed to support students and job seekers in mastering DSA, programming, and core computer science subjects for interviews and placements. The project combines structured content and an interactive web interface, ensuring learners can access everything they need in one place.</div>
+              <div class="tags">
+                <small class="meta" style="display:block; margin-top:6px;">Tech:</small>
+                <div class="skill">HTML5</div>
+                <div class="skill">CSS3</div>
+                <div class="skill">Java Script</div>
+              </div>
+              <!-- <div class="tags">
+                <small class="meta" style="display:block; margin-top:6px;">API:</small>
+                <div class="skill">OpenWeather API</div>
+                <div class="skill">Geolocation API</div>
+              </div> -->
+              <div class="tags">
+                <small class="meta" style="display:block; margin-top:6px;">Content Organization:</small>
+                <div class="skill">Categorized PDFs (Cheat Sheets, Notes, Materials, Problems).</div>
+                <!-- <div class="skill">card-based layout</div> -->
+              </div>
+              <div class="tags">
+                <small class="meta" style="display:block; margin-top:6px;">Design:</small>
+                <div class="skill">Gradient styling</div>
+                <div class="skill">card-based layout</div>
+              </div>
+              
+                <small class="meta" style="display:block; margin-top:6px;">Key Features:</small>
+                  <ul style="margin:4px 0 0 16px; padding:0;">
+                  <li>Interview Cheatsheets – Quick reference PDFs for Java, DSA, SQL, OOPS, OS, Python, and more.</li>
+                  <li>Handwritten Notes – Curated, concise notes on DBMS, Azure, NLP, System Design, React, PowerBI, etc.</li>
+                  <li>Learning Materials – Foundational PDFs on Git & GitHub, JavaScript, Spring Boot, Machine Learning, Python, and more.</li>
+                  <li>Most Asked Problems – Categorized coding problems (DSA, Arrays, Strings, HashMap, Stack, Queue, Linked List, SQL, Patterns, etc.) with structured PDFs.</li>
+                  <li>Responsive Website Interface – Built with HTML, CSS, and JavaScript featuring a clean UI, hover effects, quotes, and easy download links.</li>
+                  </ul>
+
+                <div class="actions" style="margin-top:8px">
+                <a class="btn" href="https://praveena2804.github.io/CRACK_KIT/">GitHub Link:</a>
+                <!-- <a class="btn" href="#">Screenshots</a> -->
+              </div>
+                 
+            </article>
+
+
+
+            <!-- project 3 -->
+
+<article class="project">
+              <div style="display:flex;justify-content:space-between;align-items:center">
+                <strong>Telegram ChatBot Using n8n</strong>
+                <span class="chip">Personal</span>
+              </div>
+              <div class="meta">This project showcases the development of a fully automated Telegram chatbot built using n8n, a workflow automation tool. The chatbot integrates Telegram with n8n’s AI and automation nodes to handle user interactions, process inputs, and provide intelligent responses. It leverages no-code/low-code workflows to connect APIs, automate tasks, and deliver real-time responses without writing extensive backend code.</div>
+                
+
+<div class="tags">
+<small class="meta" style="display:block; margin-top:6px;">Tech:</small>
+<div class="skill">n8n</div>
+<div class="skill">Telegram Bot API</div>
+<div class="skill">HTTP Requests</div>
+<div class="skill">Groq API</div>
+</div>
+<div class="tags">
+  <small class="meta" style="display:block; margin-top:6px;">Design:</small>
+  <div class="skill">Workflow Automation</div>
+  <div class="skill">No-Code/Low-Code Architecture</div>
+  <div class="skill">Scalable & Modular Workflows</div>
+</div>
+
+<small class="meta" style="display:block; margin-top:6px;">Key Features:</small>
+<ul style="margin:4px 0 0 16px; padding:0;">
+  <li>Real-time interaction using Telegram Trigger.</li>
+  <li>AI-powered responses via Groq API integration.</li>
+  <li>Automated workflows for handling user queries.</li>
+  <li>No backend coding required – built entirely with n8n.</li>
+  <li>Customizable workflows to extend chatbot capabilities.</li>
+  <li>Secure and efficient execution of tasks.</li>
+  <li>Scalable design for future enhancements.</li>
+</ul>
+
+
+                <div class="actions" style="margin-top:8px">
+                <!-- <a class="btn" href="https://praveena2804.github.io/Nakshtra_Website/">GitHub Link:</a> -->
+                <a class="btn" href="http://t.me/Pappu_n8n_bot">ChatBot Link</a>
+              </div>
+                 
+            </article>
+            <!-- Project 3 -->
+
+            <article class="project">
+              <div style="display:flex;justify-content:space-between;align-items:center">
+                <strong>Feel Free Buddy</strong>
+                <span class="chip">Personal</span>
+              </div>
+              <div class="meta">I created Feel Free Buddy, a web-based chatbot aimed at providing emotional support, motivation, and light entertainment through a simple, user-friendly interface. The chatbot guides users through different conversational paths depending on their emotional state and delivers context-based responses that feel personal and engaging.</div>
+              <div class="tags">
+                <small class="meta" style="display:block; margin-top:6px;">Tech:</small>
+                <div class="skill">HTML5</div>
+                <div class="skill">CSS3</div>
+                <div class="skill">Java Script</div>
+              </div>
+              <!-- <div class="tags">
+                <small class="meta" style="display:block; margin-top:6px;">API:</small>
+                <div class="skill">OpenWeather API</div>
+                <div class="skill">Geolocation API</div>
+              </div> -->
+              <div class="tags">
+                <small class="meta" style="display:block; margin-top:6px;">Design:</small>
+                <div class="skill">Responsive layout</div>
+                <!-- <div class="skill">Theme based styling</div> -->
+              </div>
+                <small class="meta" style="display:block; margin-top:6px;">Key Features:</small>
+                  <ul style="margin:4px 0 0 16px; padding:0;">
+                  <li>Emotion-Based Flow – Users can share if they feel happy, sad, stressed, or bored, and the chatbot adapts accordingly.</li>
+                  <li>Motivation Boost – Provides random motivational quotes when the user needs encouragement.</li>
+                  <li>Entertainment Suggestions – Recommends Tamil movies for bored users.</li>
+                  <li>Relaxation Techniques – Guides users through breathing exercises and grounding techniques for stress relief.</li>
+                  <li>Virtual Hug Feature 🤗 – Displays a comforting hug image for emotional support.</li>
+                  <li>Custom Input Sharing – Lets users share happy news and replies with randomized celebratory responses.</li>
+                  <li>Interactive UI – Buttons styled with cheerful colors and smooth conversational flow.</li>
+                  </ul>
+
+                <div class="actions" style="margin-top:8px">
+                <a class="btn" href="https://praveena2804.github.io/FeelFree-Buddy/">GitHub Link:</a>
+                <!-- <a class="btn" href="#">Screenshots</a> -->
+              </div>
+                 
+            </article>
+
+
+
+            <!-- Project 4 (dummy) -->
+            <article class="project">
+              <div style="display:flex;justify-content:space-between;align-items:center">
+                <strong>Weather Dashboard ~ Real-Time Weather Forecasting Web Application</strong>
+                <span class="chip">Personal</span>
+              </div>
+              <div class="meta">The Weather Dashboard is a lightweight yet feature-rich web application designed to fetch and display real-time weather data for any city across the globe. Using the OpenWeather API, the application provides accurate and up-to-date weather information including temperature, humidity, weather conditions, and forecasts. The project also includes geolocation support to automatically detect and display weather details for the user’s current location.
+A unique feature of this project is dynamic theming—the background theme and accent colors change automatically based on the weather condition providing an interactive and visually appealing user experience.</div>
+              <div class="tags">
+                <small class="meta" style="display:block; margin-top:6px;">Tech:</small>
+                <div class="skill">HTML5</div>
+                <div class="skill">CSS3</div>
+                <div class="skill">Java Script</div>
+              </div>
+              <div class="tags">
+                <small class="meta" style="display:block; margin-top:6px;">API:</small>
+                <div class="skill">OpenWeather API</div>
+                <div class="skill">Geolocation API</div>
+              </div>
+              <div class="tags">
+                <small class="meta" style="display:block; margin-top:6px;">Design:</small>
+                <div class="skill">Responsive layout</div>
+                <div class="skill">Theme based styling</div>
+              </div>
+                <small class="meta" style="display:block; margin-top:6px;">Key Features:</small>
+                  <ul style="margin:4px 0 0 16px; padding:0;">
+                  <li>Real-Time Weather Data — Fetches temperature, humidity, wind speed, and description from OpenWeather API.</li>
+                  <li>Search Functionality — Users can enter any city name to get current weather.</li>
+                  <li>Geolocation Support — Auto-detects location using browser’s geolocation API.</li>
+                  <li>Dynamic Theme Changes — Background images change based on weather.</li>
+                  <li>Weather Condition Icons — Displays icons for sun, clouds, rain, etc.</li>
+                  <li>Responsive Design — Works smoothly on all devices.</li>
+                  </ul>
+
+                <div class="actions" style="margin-top:8px">
+                <a class="btn" href="https://praveena2804.github.io/WeatherDashboard/">GitHub Link:</a>
+                <!-- <a class="btn" href="#">Screenshots</a> -->
+              </div>
+                 
+            </article>
+          
+
+          <!-- Project 5 -->
+
+                      <article class="project">
+              <div style="display:flex;justify-content:space-between;align-items:center">
+                <strong>Daily Task Remainder</strong>
+                <span class="chip">Personal</span>
+              </div>
+              <div class="meta">I designed and built a Daily Task Reminder Website that functions as a personal productivity tool to help users manage their schedules more efficiently. The focus was on creating a simple, responsive, and user-friendly interface that works seamlessly on both desktop and mobile devices.</div>
+              <div class="tags">
+                <small class="meta" style="display:block; margin-top:6px;">Tech:</small>
+                <div class="skill">HTML5</div>
+                <div class="skill">CSS3</div>
+                <div class="skill">Java Script</div>
+              </div>
+              <div class="tags">
+                <small class="meta" style="display:block; margin-top:6px;">API:</small>
+                <div class="skill">OpenWeather API</div>
+                <div class="skill">Geolocation API</div>
+              </div>
+              <div class="tags">
+                <small class="meta" style="display:block; margin-top:6px;">Design:</small>
+                <div class="skill">Responsive layout</div>
+              </div>
+                <small class="meta" style="display:block; margin-top:6px;">Key Features:</small>
+                  <ul style="margin:4px 0 0 16px; padding:0;">
+                  <li>Task Management – Add, edit, and delete tasks.</li>
+                  <li>Reminders – Option to set reminders for important tasks.</li>
+                  <li>Daily Planner View – Organizes tasks in a structured timeline.</li>
+                  <li>Responsive Design – Optimized for mobile, tablet, and desktop.</li>
+                  <li>Interactive UI – Smooth navigation and engaging design for better usability.</li>
+                  <li>Persistent Storage (if implemented) – Keeps tasks saved locally for convenience.</li>
+                  </ul>
+
+                <div class="actions" style="margin-top:8px">
+                <a class="btn" href="https://praveena2804.github.io/DailyTaskPlanner/">GitHub Link:</a>
+                <!-- <a class="btn" href="#">Screenshots</a> -->
+              </div>
+                 
+            </article>
+          </div>
+        <!-- </div> -->
+
+        <div id="certification" class="card fade-up" style="margin-top:18px;animation-delay:0.14s">
+
+<section id="certifications" style="padding: 30px; font-family: Arial, sans-serif;">
+  <h2>📜 Certifications</h2>
+  
+  <div style="border: 2px solid #ddd; padding: 20px; border-radius: 12px; margin-top: 20px; box-shadow: 2px 2px 8px rgba(0,0,0,0.1);">
+    <h3>Introduction to JAVA</h3>
+    <p>I successfully completed the Introduction to Java training with Coding Ninjas (Sep 2023 – Nov 2023). This program gave me a strong foundation in programming concepts and helped me understand the fundamentals of Java syntax, logic building, and object-oriented programming. It was designed to build clarity in writing structured code and solving problems step by step.
+</p>
+<p>The course emphasized hands-on practice, where I implemented small coding challenges and gradually moved toward structured programs. I learned how to design reusable and modular code, which helped me understand how software development is approached in real-world scenarios. The assignments and exercises improved my debugging skills and taught me how to break down a large problem into manageable parts.
+</p>
+<p>I also explored the object-oriented principles of Java—such as classes, objects, inheritance, polymorphism, abstraction, and encapsulation—which strengthened my understanding of how to model real-world problems in code. Additionally, I was introduced to collections, exception handling, and file handling, which gave me a taste of Java’s power in handling complex data and robust application building.
+</p>
+    
+      <strong>Verification Link:</strong> 
+      <a href="certificates\javaCodingNinjas.jpg" target="_blank">View Certificate</a>
+    </p>
+    
+    <h4>Key Learnings:</h4>
+    <ul>
+      <li>Java basics: syntax, variables, operators, and data types</li>
+      <li>Control flow: loops, conditions, and branching statements</li>
+      <li>Functions, recursion, and modular programming</li>
+      <li>Object-Oriented Programming (OOP): classes, objects, inheritance, polymorphism, abstraction, encapsulation</li>
+    <li>Introduction to the Collections framework (ArrayList, LinkedList, HashMap)</li>
+<li>Exception handling and file handling for robust applications</li>
+    <li>Problem-solving using arrays, strings, and loops</li>
+    </ul>
+    </div>
+
+
+
+
+    <div style="border: 2px solid #ddd; padding: 20px; border-radius: 12px; margin-top: 20px; box-shadow: 2px 2px 8px rgba(0,0,0,0.1);">
+    <h3>DATA STRUCTURES AND ALGORITHMS</h3>
+    <p>I successfully completed the Data Structures in Java course with Coding Ninjas (Nov 2023 – Mar 2024). This training provided me with an in-depth understanding of how data is stored, organized, and manipulated in memory, as well as how different data structures impact the efficiency of programs.
+</p>
+<p>The course gave me strong exposure to arrays, strings, recursion, linked lists, stacks, queues, trees, graphs, and hashing techniques, helping me to understand the strengths and weaknesses of each. Through practical coding exercises, I learned how to select the right data structure for solving specific problems, which is crucial for building optimized and scalable applications.
+</p>
+<p>
+  I also developed a deeper understanding of algorithmic complexity (time and space analysis) and how different approaches can drastically affect performance. Problem-solving sessions and assignments trained me to break down problems step by step, test edge cases, and write code that is both efficient and maintainable.
+
+</p>
+      <strong>Verification Link:</strong> 
+      <a href="certificates\DSAcodingNinjas.jpg" target="_blank">View Certificate</a>
+    </p>
+    
+    <h4>Key Learnings:</h4>
+    <ul>
+      <li>Arrays, Strings, and Recursion</li>
+      <li>Linked Lists (singly, doubly, circular)</li>
+      <li>Stacks and Queues</li>
+      <li>Trees and Binary Search Trees</li>
+      <li>Graphs and traversal algorithms (BFS, DFS, shortest path, etc.)</li>
+      <li>Hashing and HashMaps</li>
+      <li>Time & Space Complexity Analysis</li>
+      <li>Basics of Dynamic Programming</li>
+    </ul>
+    </div>
+
+
+
+
+    <div style="border: 2px solid #ddd; padding: 20px; border-radius: 12px; margin-top: 20px; box-shadow: 2px 2px 8px rgba(0,0,0,0.1);">
+    <h3>Microsoft Azure - Cloud Computing</h3>
+    <p>I successfully completed the Microsoft Azure Cloud Certification conducted by Tarcin Robotic LLP in collaboration with my institution (KLN College of Engineering - Feb 2025). This was a 5-day intensive value-added course that combined both theoretical concepts and hands-on training, giving me a strong foundation in cloud computing and Microsoft Azure services.
+</p>
+<p>The course provided insights into how cloud infrastructure works and how Azure enables businesses to scale, manage, and secure applications effectively. I gained practical experience in using the Azure platform for deploying, managing, and monitoring applications, which gave me a deeper understanding of real-world cloud solutions.</p>
+      <p>I also learned about the importance of cloud adoption in modern IT, including cost-effectiveness, scalability, and disaster recovery solutions. The hands-on labs and assignments helped me apply theoretical concepts directly on Azure, bridging the gap between learning and practical application.
+</p>
+<strong>Verification Link:</strong> 
+      <a href="certificates\azure.jpg" target="_blank">View Certificate</a>
+    </p>
+    
+    <h4>Key Learnings:</h4>
+    <ul>
+      <li>Fundamentals of Cloud Computing and Azure Architecture</li>
+      <li>Azure Resource Manager and Virtual Machines</li>
+      <li>Storage services and management in Azure</li>
+      <li>Networking and Security basics in Azure</li>
+      <li>Identity and Access Management (IAM)</li>
+      <li>Introduction to Azure App Services and Databases</li>
+      <li>Monitoring, scaling, and cost optimization in the cloud</li>
+      <li>Practical exposure through hands-on training</li>
+    </ul>
+    </div>
+
+
+
+    <div style="border: 2px solid #ddd; padding: 20px; border-radius: 12px; margin-top: 20px; box-shadow: 2px 2px 8px rgba(0,0,0,0.1);">
+    <h3>NPTEL - Privacy and Security in Online Social Media</h3>
+    <p>I successfully completed the 12-week NPTEL certification on Privacy and Security in Online Social Media (Jan – Apr 2025), offered by IIIT Hyderabad and coordinated by IIT Madras. This program provided deep insights into how social media platforms work, the potential privacy and security risks users face, and the techniques used to analyze online activities.
+</p>
+<p>The course explored the technical, social, and ethical aspects of online social media. I learned how data is collected, shared, and sometimes misused on these platforms, along with the tools and methods used for social network analysis. The assignments and proctored exam helped me gain practical understanding of information security, digital footprints, identity management, and privacy-preserving mechanisms.
+</p>
+<p>It also emphasized real-world case studies, showing how misinformation spreads, how attackers exploit vulnerabilities, and how researchers analyze social networks to detect patterns of abuse. This helped me understand not only the technical side of online security but also the human and societal impact of digital interactions.
+</p>
+      <strong>Verification Link:</strong> 
+      <a href="certificates\privacynptel.jpg" target="_blank">View Certificate</a>
+    </p>
+    
+    <h4>Key Learnings:</h4>
+    <ul>
+      <li>Fundamentals of privacy and security in online platforms</li>
+      <li>Social network analysis (graphs, nodes, edges, communities)</li>
+      <li>User profiling, identity and anonymity in social media</li>
+      <li>Information diffusion: how content spreads online (e.g., rumors, fake news)</li>
+    <li>Detection of spam, bots, and malicious activities</li>
+    <li>Privacy-preserving mechanisms and ethical concerns</li>
+    <li>Real-world case studies of data breaches and security challenges
+</li>
+  </ul>
+    </div>
+
+
+
+
+
+    <div style="border: 2px solid #ddd; padding: 20px; border-radius: 12px; margin-top: 20px; box-shadow: 2px 2px 8px rgba(0,0,0,0.1);">
+    <h3>NPTEL - Social Network Analysis</h3>
+    <p>I successfully completed the 12-week NPTEL certification on Social Network Analysis (Jul – Oct 2024), offered by the Indian Institute of Technology Madras (IIT Madras). This course introduced me to the fundamental concepts, theories, and applications of analyzing social networks, with a mix of mathematical models, graph theory, and real-world case studies.
+</p>
+<p>The program focused on how social interactions can be represented as graphs and networks, where people (nodes) and their relationships (edges) can be studied to uncover patterns, influence, and information flow. Through lectures, assignments, and a proctored exam, I gained practical exposure to how network structures affect communication, trust, diffusion of information, and community formation.</p>
+      <p>This course was especially valuable in linking data science concepts with real-world applications, such as studying how ideas spread, how communities evolve, and how hidden patterns can be discovered in online social platforms.
+</p>
+<strong>Verification Link:</strong> 
+      <a href="certificates\socialnptel    .jpg" target="_blank">View Certificate</a>
+    </p>
+    
+    <h4>Key Learnings:</h4>
+    <ul>
+      <li>Fundamentals of graph theory applied to social networks</li>
+    <li>Centrality measures: degree, betweenness, closeness, eigenvector</li>
+    <li>Community detection and clustering in networks</li>
+    <li>Small-world phenomenon, strong and weak ties, and influence models</li>
+<li>Information diffusion and cascade effects in social platforms</li>
+<li>Random graphs, scale-free networks, and real-world network models</li>
+    <li>Case studies on online platforms (Twitter, Facebook, etc.) to understand communication and influence patterns</li>
+    </ul>
+    </div>
+
+
+
+    <div style="border: 2px solid #ddd; padding: 20px; border-radius: 12px; margin-top: 20px; box-shadow: 2px 2px 8px rgba(0,0,0,0.1);">
+    <h3>Spoken Tutorial - JavaScript</h3>
+    <p>
+I successfully completed the JavaScript Training Program (April 2025), conducted under the Spoken Tutorial Project, IIT Bombay, and organized at K.L.N College of Engineering. The training was designed to build a strong foundation in client-side scripting with JavaScript, focusing on both theoretical understanding and practical problem-solving through structured exercises.
+    </p>
+<p>The program emphasized the role of JavaScript in creating dynamic, interactive, and user-friendly web applications. Through guided tutorials, coding practice, and an online proctored exam, I gained a deeper understanding of how JavaScript integrates with HTML and CSS to bring responsiveness, interactivity, and logic to modern websites.
+</p>
+<p>This certification was valuable in strengthening my web development skills, helping me connect concepts of programming logic with real-world front-end application development.
+</p>
+
+      <strong>Verification Link:</strong> 
+      <a href="certificates\jsSpoken.jpg" target="_blank">View Certificate</a>
+    </p>
+    
+    <h4>Key Learnings:</h4>
+    <ul>
+      <li>Fundamentals of JavaScript syntax and programming constructs</li>
+<li>Working with variables, operators, conditional statements, and loops</li>
+<li>Functions, arrays, and objects for modular coding</li>
+<li>Event handling and DOM (Document Object Model) manipulation</li>
+<li>Form validation and basic error handling in web pages</li>
+<li>Integration of JavaScript with HTML & CSS to enhance interactivity</li>
+<li>Exposure to debugging techniques and structured problem-solving</li>
+    </ul>
+    </div>
+
+
+
+    <div style="border: 2px solid #ddd; padding: 20px; border-radius: 12px; margin-top: 20px; box-shadow: 2px 2px 8px rgba(0,0,0,0.1);">
+    <h3>Spoken Tutorial - C</h3>
+    <p>I successfully completed the C Training Program (November 2023), conducted under the Spoken Tutorial Project, IIT Bombay, and organized at K.L.N. College of Engineering. The training was structured to provide a strong foundation in the C programming language, with emphasis on both theoretical concepts and practical coding skills, tested through an online proctored exam</p>
+<p>This program helped me strengthen my problem-solving abilities and build the ability to write efficient, modular, and structured programs. It also served as an entry point into core programming concepts that form the base for advanced languages like C++, Java, and Python.
+</p>
+
+      <strong>Verification Link:</strong> 
+      <a href="certificates\cSpoken.jpg" target="_blank">View Certificate</a>
+    </p>
+    
+    <h4>Key Learnings:</h4>
+    <ul>
+      <li>Understanding C syntax, keywords, and data types
+      </li>
+      <li>Implementation of operators, conditional statements, and loops for logical problem-solving</li>
+<li>Designing modular programs using functions</li>
+<li>Hands-on coding with arrays, strings, and pointers for memory handling
+</li>
+<li>Application of structures and user-defined data types to represent complex entities
+</li>
+<li>Debugging skills and step-by-step logical program development</li>
+    </ul>
+    </div>
+
+
+
+
+    <div style="border: 2px solid #ddd; padding: 20px; border-radius: 12px; margin-top: 20px; box-shadow: 2px 2px 8px rgba(0,0,0,0.1);">
+    <h3>National Science Day</h3>
+    <p>Completed the Introduction to JAVA certification from Coding Ninjas, under the mentorship of industry experts. Acquired a solid foundation in core Java programming including object-oriented principles (OOPs), control structures, arrays, recursion, and exception handling. Gained practical exposure to problem-solving with Data Structures & Algorithms (DSA) concepts such as linked lists, stacks, and queues. The training emphasized writing efficient, reusable, and modular code while strengthening debugging and logical thinking skills</p>
+    <p>I actively participated in the Scientific Model Contest, conducted on the occasion of National Science Day 2023 (organized by KLNCESHA & IIPC, KLN College of Engineering, on 28th February 2023). For this contest, I developed a project titled “2D Snake Game using Python”, which showcased my ability to transform programming logic into an engaging, interactive model.</p>
+<p>The Snake Game project was designed using Python, where I implemented fundamental programming concepts such as loops, conditionals, and functions, along with event handling and collision detection to ensure smooth gameplay. The game included features like real-time snake movement, food generation, dynamic score tracking, and game-over conditions, which made it both functional and user-friendly. This experience helped me explore the practical side of Python programming beyond classroom exercises, applying coding skills to build a model that could be demonstrated in a technical forum.</p>
+<p>Participating in this event provided a platform to present my work to faculty and peers, improving my technical communication and presentation skills. It also boosted my problem-solving mindset, as I had to debug errors, refine logic, and ensure the game ran seamlessly within the given timeframe.
+</p>
+      <strong>Verification Link:</strong> 
+      <a href="certificates\snakegame.jpg" target="_blank">View Certificate</a>
+    </p>
+    
+    <h4>Key Learnings:</h4>
+    <ul>
+      <li>Strengthened understanding of Python programming constructs including variables, loops, conditionals, and functions.</li>
+<li>Developed a hands-on understanding of event-driven programming and how to handle real-time user input</li>
+<li>Implemented game logic such as snake movement, food generation, collision detection, and score updating.
+</li>
+<li>Learned the importance of modular coding for readability and scalability.
+</li>
+<li>Gained confidence in debugging and logical error handling in live projects.
+</li>
+<li>Enhanced creativity and innovation by transforming coding concepts into a working scientific model</li>
+    <li>Improved presentation and technical explanation skills by showcasing the project in a competitive academic environment.
+</li>
+</ul>
+    </div>
+
+
+
+    <div style="border: 2px solid #ddd; padding: 20px; border-radius: 12px; margin-top: 20px; box-shadow: 2px 2px 8px rgba(0,0,0,0.1);">
+    <h3>Data Structure and Algorithms Workshop</h3>
+    <p>I successfully completed a Data Structures & Algorithms workshop conducted by GeeksforGeeks during Vortex ’24, the National Level Technical Symposium organized by the Computer Science and Engineering Association of NIT Tiruchirappalli from 8th to 10th March, 2024. This workshop provided in-depth insights into the core principles of DSA and their role in solving computational problems efficiently.
+</p>
+<p>The training covered a wide range of fundamental and advanced topics such as arrays, linked lists, stacks, queues, trees, graphs, recursion, sorting and searching techniques, dynamic programming, and algorithmic problem-solving strategies. The sessions were structured to balance both theoretical understanding and hands-on coding practice, ensuring that participants could apply concepts to real-world problem statements.</p>
+<p>Through live examples, coding challenges, and interactive discussions, I strengthened my ability to design optimized algorithms and choose appropriate data structures for different scenarios. This experience not only enhanced my analytical thinking but also prepared me for competitive programming and technical interviews where DSA proficiency is highly valued.</p>
+
+      <strong>Verification Link:</strong> 
+      <a href="certificates\nit.jpg" target="_blank">View Certificate</a>
+    </p>
+    
+    <h4>Key Learnings:</h4>
+    <ul>
+      <li>Understood the importance of time and space complexity analysis in algorithm design.</li>
+    <li>Gained practical exposure to implementing linear and non-linear data structures (arrays, linked lists, stacks, queues, trees, and graphs).</li>
+    <li>Learned sorting and searching algorithms (binary search, merge sort, quicksort, etc.) and their use cases</li>
+    <li>Applied recursion and backtracking techniques to solve challenging problems.
+</li>
+    <li>Explored dynamic programming (DP) approaches for optimizing recursive solutions.
+</li>
+    <li>Strengthened problem-solving skills through hands-on coding exercises.</li>
+<li>Improved the ability to approach problems with structured logic and efficiency-driven solutions.</li>
+
+    </ul>
+    </div>
+
+
+    <div style="border: 2px solid #ddd; padding: 20px; border-radius: 12px; margin-top: 20px; box-shadow: 2px 2px 8px rgba(0,0,0,0.1);">
+    <h3>MATLAB Onramp</h3>
+    <p>I successfully completed the MATLAB Onramp course offered by MathWorks Training Services on 28th November 2023. This self-paced training provided a solid introduction to MATLAB, a powerful programming platform widely used in engineering, scientific research, and data analysis. The course offered a hands-on approach, enabling me to explore MATLAB’s features through practical coding exercises and guided tutorials.
+</p>
+<p>The training covered the fundamentals of MATLAB programming, including working with variables, vectors, and matrices, writing scripts and functions, visualizing data, and performing basic mathematical operations. Emphasis was placed on applying MATLAB to solve real-world computational and analytical problems effectively.
+</p>
+<p>Through interactive lessons and coding challenges, I gained confidence in using MATLAB as a tool for numerical computation, data visualization, and algorithm development. The structured content ensured a smooth learning curve, making complex concepts easier to understand and apply in practical scenarios.</p>
+
+      <strong>Verification Link:</strong> 
+      <a href="certificates\matlab.jpg" target="_blank">View Certificate</a>
+    </p>
+    
+    <h4>Key Learnings:</h4>
+    <ul>
+      <li>Understood the basics of MATLAB interface and environment setup.
+</li>
+<li>Learned to create, manipulate, and analyze variables, vectors, and matrices.
+</li>
+<li>Gained practical exposure to writing scripts and functions for automation.</li>
+<li>Visualized data using MATLAB plotting tools and interpreted results effectively.</li>
+<li>Applied mathematical operations and logical indexing for problem-solving.</li>
+<li>Strengthened the foundation for advanced MATLAB applications in engineering and data science.</li>
+
+    </ul>
+    </div>
+
+
+
+    <div style="border: 2px solid #ddd; padding: 20px; border-radius: 12px; margin-top: 20px; box-shadow: 2px 2px 8px rgba(0,0,0,0.1);">
+    <h3>Placement Preparation Program</h3>
+    <p>I successfully completed a 1-day Placement Preparation Program conducted by Symposium, designed to equip students with the essential skills and strategies required for campus recruitment and professional interviews. This focused training provided valuable insights into the placement process, covering both technical and non-technical aspects crucial for excelling in interviews.
+</p>
+<p>The program emphasized aptitude development, logical reasoning, problem-solving strategies, and effective communication. In addition, it highlighted resume-building techniques, interview etiquette, and approaches to tackle group discussions and HR rounds. Practical tips and mock sessions allowed participants to identify their strengths and areas of improvement, ensuring readiness for real-world placement scenarios.
+</p>
+      <strong>Verification Link:</strong> 
+      <a href="certificates\placement.jpg" target="_blank">View Certificate</a>
+    </p>
+    
+    <h4>Key Learnings:</h4>
+    <ul>
+<li>Understood the structure and expectations of campus recruitment processes.
+</li>
+<li>Strengthened aptitude, logical reasoning, and problem-solving skills.
+</li>
+<li>Gained confidence in communication and interview presentation.</li>
+<li>Learned effective resume-building and self-presentation strategies.
+</li>
+<li>Acquired techniques to perform well in group discussions and HR rounds.</li>
+<li>Built awareness of common mistakes and how to avoid them during interviews.
+</li>
+
+    </ul>
+    </div>
+
+
+
+</section>
+
+</div>
+
+
+
+
+          <!-- About -->
+          <div id="about" class="card fade-up" style="margin-top:18px;animation-delay:0.14s">
+            <h3 style="margin:0">About Me</h3>
+            <p class="meta" style="margin-top:8px;color:var(--muted)">Aspiring Artificial Intelligence and Data Science student with strong skills in Java, Data Structures & Algorithms, and web technologies. Passionate about problem-solving, continuous learning, and building efficient solutions.</p>
+
+            <h4 style="margin-top:12px">EDUCATION</h4>
+            <div class="meta">X-Std • O.C.P.M. Girls Higher Secondary School • 2020</div>
+            <div class="meta">Secured 72%</div>
+            <br>
+            <div class="meta">XII-Std • O.C.P.M. Girls Higher Secondary School • 2022</div>
+            <div class="meta">Secured 81.67%</div>
+            <br>
+            <div class="meta">B.Tech Artificial Intelligence and Data Science • 2022-2026</div>
+            <div class="meta">KLN College of Engineering</div>
+            <div class="meta">Secured 85.54% (till 5th sem)</div>
+
+            <br>
+            <h4 style="margin-top:12px">INTERNSHIP</h4>
+            <div class="meta">• Java Full Stack (with SQL Server)</div>
+            <div class="meta">PS Software Lab, Chennai/Remote</div>
+            <div class="meta">Jan 2025-June 2025</div>
+            <br>
+            <div class="meta">I have completed a five-month internship at PS Software Lab, Chennai, from January to June 2025, where I was trained in Java Full Stack Development with a focus on SQL Server. The program helped me understand the basics of backend and database integration, along with front-end structuring using core Java concepts. During the internship, I was appreciated for being motivated and hardworking. I worked sincerely on assigned tasks, improved my technical knowledge, and gained valuable exposure to real-time software development practices.</div>
+
+            <br>
+            <div class="meta">• Tarcin Robotics • Current</div>
+            <br>
+            <h4 style="margin-top:12px">LANGUAGES KNOWN</h4>
+            <div class="meta">• English </div>
+            <div class="meta">• Tamil </div>
+<br>
+            <h4 style="margin:0">CONTACT</h4>
+            <div id="contact-info" class="contact-info" style="margin-top:10px">
+              <!-- Replace with your real contact info -->
+              <div class="contact-item"><strong>Email:</strong><span id="emailText">praveenasaravan2804@gmail.com</span></div>
+              <div class="contact-item"><strong>Phone:</strong><span>+91 9488717104</span></div>
+              <div class="contact-item"><strong>Location:</strong><span>Madurai, Tamil Nadu</span></div>
+              <div class="divider"></div>
+              <div style="display:flex;gap:8px;margin-top:10px">
+                <a class="btn" href="https://www.linkedin.com/in/praveena-saravanan-2a47a527a/">LinkedIn</a>
+                <a class="btn" href="https://github.com/praveena2804">GitHub</a>
+              </div>
+            </div>
+
+            
+
+          </div>
+
+        </section>
+
+        <!-- Right column: sidebar -->
+        <!-- <aside class="side">
+          <div class="card" style="position:sticky;top:24px">
+            <h4 style="margin:0">Contact</h4>
+            <div class="contact-info" style="margin-top:10px"> -->
+              <!-- Replace with your real contact info -->
+              <!-- <div class="contact-item"><strong>Email:</strong><span id="emailText">praveenasaravan2804@gmail.com</span></div>
+              <div class="contact-item"><strong>Phone:</strong><span>+91 9488717104</span></div>
+              <div class="contact-item"><strong>Location:</strong><span>Madurai, Tamil Nadu</span></div>
+              <div class="divider"></div>
+              <div style="display:flex;gap:8px;margin-top:10px">
+                <a class="btn" href="https://www.linkedin.com/in/praveena-saravanan-2a47a527a/">LinkedIn</a>
+                <a class="btn" href="https://github.com/praveena2804">GitHub</a>
+              </div>
+            </div>
+          </div> -->
+
+          <!-- <div class="card" style="margin-top:16px">
+            <h4 style="margin:0">Quick Skills</h4>
+            <div style="margin-top:10px;display:grid;grid-template-columns:repeat(2,1fr);gap:8px">
+              <div class="chip">Java</div>
+              <div class="chip">DSA</div>
+              <div class="chip">SQL</div>
+              <div class="chip">HTML</div>
+            </div>
+          </div> -->
+
+          <div id="resume" class="card" style="margin-top:16px">
+            <!-- <h4 style="margin:0">Download</h4> -->
+            <p class="meta" style="margin-top:8px;color:var(--muted)"></p>
+            <div style="margin-top:8px">
+                <a href="https://drive.google.com/uc?export=download&id=1IedzBORgulj3qrD_MxWY2slBMwuUfwev" download>
+                    <button>Download CV</button>
+                </a>
+            </div>
+          </div>
+        </aside>
+
+      </div>
+
+      <footer>
+        Built with ❤️ - PRAVEENA S • <small id="year"></small>
+      </footer>
+
+    </main>
+  </div>
+
+  <button class="top-btn" id="topBtn" title="Back to top">Top</button>
+
+  <script>
+    // ---------------------------
+    // Small JS helpers (edit as needed)
+    // ---------------------------
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Smooth scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', function(e){
+        const href=this.getAttribute('href');
+        if(href.length>1){
+          e.preventDefault();
+          document.querySelector(href).scrollIntoView({behavior:'smooth',block:'start'});
+        }
+      })
+    })
+
+    // Top button
+    const topBtn = document.getElementById('topBtn');
+    topBtn.addEventListener('click', ()=>window.scrollTo({top:0,behavior:'smooth'}));
+
+    // Theme toggle (light/dark simplistic switch)
+    const themeToggle = document.getElementById('themeToggle');
+    themeToggle.addEventListener('click', ()=>{
+      const root = document.documentElement;
+      if(root.style.getPropertyValue('--bg') === '#0f1724'){
+        // switch to light-ish
+        root.style.setProperty('--bg','#f7fafc');
+        root.style.setProperty('--card','#ffffff');
+        root.style.setProperty('--muted','#475569');
+        root.style.setProperty('--accent','#0ea5a4');
+        root.style.setProperty('--glass','rgba(0,0,0,0.04)');
+        root.style.setProperty('color-scheme','light');
+        document.body.style.color='#042027';
+      } else {
+        // dark
+        root.style.setProperty('--bg','#0f1724');
+        root.style.setProperty('--card','#0b1220');
+        root.style.setProperty('--muted','#9aa7b2');
+        root.style.setProperty('--accent','#4fbbef');
+        root.style.setProperty('--glass','rgba(255,255,255,0.04)');
+        root.style.setProperty('color-scheme','dark');
+        document.body.style.color='';
+      }
+    });
+
+    // Download CV (placeholder behaviour) - replace href with actual file path
+    document.getElementById('downloadCv').addEventListener('click', function(e){
+      e.preventDefault();
+      alert('Replace the download link in the HTML with the path to your CV PDF.');
+    });
+
+    // small entrance animation trigger
+    window.addEventListener('load', ()=>{
+      document.querySelectorAll('.fade-up').forEach((el,i)=>{
+        el.style.animationDelay = (i*0.06)+'s';
+      })
+    })
+
+    // Accessibility: simple focus outline for keyboard users
+    document.body.addEventListener('keyup', (e)=>{
+      if(e.key === 'Tab') document.documentElement.style.setProperty('--focus','2px solid rgba(79,187,239,0.3)');
+    })
+  </script>
+
+  <!--
+    HOW TO USE:
+    1. Replace placeholder text (Your Name, title, email, projects) with your real details.
+    2. Add real links for GitHub/LinkedIn and update the 'View code' / 'Live demo' anchors.
+    3. To deploy: create a GitHub repo, push this file (index.html) and enable GitHub Pages, or deploy via Netlify/Vercel.
+    4. If you want a PDF resume download, put your resume in the project folder and set the href on #downloadCv to the file path.
+
+    NOTES: Everything is intentionally left simple and minimal so it's easy to customise.
+  -->
+</body>
+</html>
