@@ -111,21 +111,20 @@
         <a class="btn" href="#about">About Me</a>
         <a class="btn" href="#contact-info">Contact</a>
         <a class="btn" href="#resume">Resume</a>
-        <button class="btn" id="themeToggle" title="Toggle theme">Toggle</button>
+        
       </nav>
 
     </header>
 
     <main>
-      <!-- <div class="grid"> -->
-        <!-- Left column: main content -->
+      
         <section>
           <div class="card hero fade-up" style="animation-delay:0.08s">
             <h1>Hi I’m <span id="placeholder-name">PRAVEENA S</span></h1>
             <p class="lead">Final-year B.Tech student in Artificial Intelligence and Data Science, passionate about solving real-world problems through machine learning, data analytics, and software development.</p>
 
             <div class="skills" aria-hidden>
-              <!-- Replace these with your actual skills -->
+              
               <div class="skill">Java</div>
               <div class="skill">Data Structure and Algorithms</div>
               <div class="skill">Python</div>
@@ -180,10 +179,106 @@
 
                 <div class="actions" style="margin-top:8px">
                 <a class="btn" href="https://praveena2804.github.io/Nakshtra_Website/">GitHub Link:</a>
-                <!-- <a class="btn" href="#">Screenshots</a> -->
+                
               </div>
                  
             </article>
+
+
+
+
+
+          <article class="project">
+              <div style="display:flex;justify-content:space-between;align-items:center">
+                <strong>Astronaut Daily Schedule Organizer</strong>
+                <span class="chip">Personal</span>
+              </div>
+              <div class="meta">This project demonstrates the development of a console-based Java application for managing astronaut daily tasks. It allows adding, editing, removing, viewing, and marking tasks as completed while ensuring no schedule overlaps occur. Data is persisted in JSON, and a logging mechanism tracks usage and errors. The project emphasizes clean code, SOLID principles, and the use of design patterns for maintainability and scalability.</div>
+              <div class="tags">
+                <small class="meta" style="display:block; margin-top:6px;">Tech:</small>
+                <div class="skill">Java 21</div>
+                <div class="skill">Maven</div>
+                <div class="skill">JSON (for persistence)</div>
+                <div class="skill">SLF4J + Logback (for logging)</div>
+                <div class="skill">JUnit (for unit testing)</div>
+              </div>
+              
+              <div class="tags">
+                <small class="meta" style="display:block; margin-top:6px;">Design:</small>
+                <div class="skill">Singleton Pattern for centralized schedule management</div>
+                <div class="skill">Factory Pattern for task object creation</div>
+                <div class="skill">Observer Pattern for conflict detection and notifications</div>
+                <div class="skill">SOLID Principles and OOP for clean, extensible architecture</div>
+              </div>
+              
+                <small class="meta" style="display:block; margin-top:6px;">Key Features:</small>
+                  <ul style="margin:4px 0 0 16px; padding:0;">
+                  <li>Add, edit, remove, view, and mark tasks as completed.</li>
+                  <li>Automatic conflict detection for overlapping schedules.</li>
+                  <li>Task filtering by priority level.</li>
+                  <li>JSON-based data storage for persistence.</li>
+                  <li>Structured logging of operations and errors.</li>
+                  <li>Graceful error handling for invalid inputs.</li>
+                  <li>Packaged as a runnable fat JAR using Maven.</li>
+                  <li>Includes unit tests and clear documentation.</li>
+                  </ul>
+
+                <div class="actions" style="margin-top:8px">
+                <a class="btn" href="https://github.com/praveena2804/AstronautDailyScheduleOrganizer">GitHub Link:</a>
+                
+              </div>
+                 
+            </article>  
+
+
+
+
+
+
+
+            <article class="project">
+              <div style="display:flex;justify-content:space-between;align-items:center">
+                <strong>Design Patterns Demo in Java</strong>
+                <span class="chip">Personal</span>
+              </div>
+              <div class="meta">This project demonstrates six core software design patterns implemented in Java with practical examples. It covers two behavioral patterns (Strategy, Observer), two creational patterns (Singleton, Factory Method), and two structural patterns (Adapter, Decorator). The project emphasizes robust logging, exception handling, input validation, and retry mechanisms to simulate real-world application scenarios.</div>
+                <div class="tags">
+                <small class="meta" style="display:block; margin-top:6px;">Tech:</small>
+                <div class="skill">Java 21</div>
+                <div class="skill">JDK 17+</div>
+              </div>
+              
+              <div class="tags">
+                <small class="meta" style="display:block; margin-top:6px;">Design:</small>
+                <div class="skill">Modular & Clean Architecture</div>
+                <div class="skill">Behavioral, Creational, Structural Pattern Implementation</div>
+                <div class="skill">Robust Logging & Exception Handling</div>
+                <div class="skill">Retry Mechanisms & Input Validation</div>
+              </div>
+              
+                <small class="meta" style="display:block; margin-top:6px;">Key Features:</small>
+                  <ul style="margin:4px 0 0 16px; padding:0;">
+                  <li>Dynamic text formatting using Strategy pattern.
+                  <li>Real-time weather station simulation with Observer pattern.</li>
+                  <li>Centralized configuration management via Singleton pattern.</li>
+                  <li>Flexible notification creation with Factory Method pattern.</li>
+                  <li>Legacy payment integration using Adapter pattern.</li>
+                  <li>Message service enhancements (logging, encryption, compression) via Decorator pattern.</li>
+                  <li>Frontend visualization for interactive demonstration.</li>
+                  <li>Scalable, modular design for easy extension.</li>
+                  </ul>
+
+                <div class="actions" style="margin-top:8px">
+                <a class="btn" href="https://github.com/praveena2804/DesignPatterns">GitHub Link:</a>
+                
+              </div>
+                 
+            </article>
+
+
+
+
+
 
 
             <!-- Project 2 -->
@@ -200,15 +295,11 @@
                 <div class="skill">CSS3</div>
                 <div class="skill">Java Script</div>
               </div>
-              <!-- <div class="tags">
-                <small class="meta" style="display:block; margin-top:6px;">API:</small>
-                <div class="skill">OpenWeather API</div>
-                <div class="skill">Geolocation API</div>
-              </div> -->
+              
               <div class="tags">
                 <small class="meta" style="display:block; margin-top:6px;">Content Organization:</small>
                 <div class="skill">Categorized PDFs (Cheat Sheets, Notes, Materials, Problems).</div>
-                <!-- <div class="skill">card-based layout</div> -->
+                
               </div>
               <div class="tags">
                 <small class="meta" style="display:block; margin-top:6px;">Design:</small>
@@ -306,7 +397,7 @@
                   <li>Motivation Boost – Provides random motivational quotes when the user needs encouragement.</li>
                   <li>Entertainment Suggestions – Recommends Tamil movies for bored users.</li>
                   <li>Relaxation Techniques – Guides users through breathing exercises and grounding techniques for stress relief.</li>
-                  <li>Virtual Hug Feature 🤗 – Displays a comforting hug image for emotional support.</li>
+                  <li>Virtual Hug Feature – Displays a comforting hug image for emotional support.</li>
                   <li>Custom Input Sharing – Lets users share happy news and replies with randomized celebratory responses.</li>
                   <li>Interactive UI – Buttons styled with cheerful colors and smooth conversational flow.</li>
                   </ul>
@@ -407,7 +498,7 @@ A unique feature of this project is dynamic theming—the background theme and a
         <div id="certification" class="card fade-up" style="margin-top:18px;animation-delay:0.14s">
 
 <section id="certifications" style="padding: 30px; font-family: Arial, sans-serif;">
-  <h2>📜 Certifications</h2>
+  <h2>Certifications</h2>
   
   <div style="border: 2px solid #ddd; padding: 20px; border-radius: 12px; margin-top: 20px; box-shadow: 2px 2px 8px rgba(0,0,0,0.1);">
     <h3>Introduction to JAVA</h3>
@@ -746,7 +837,12 @@ I successfully completed the JavaScript Training Program (April 2025), conducted
             <div class="meta">I have completed a five-month internship at PS Software Lab, Chennai, from January to June 2025, where I was trained in Java Full Stack Development with a focus on SQL Server. The program helped me understand the basics of backend and database integration, along with front-end structuring using core Java concepts. During the internship, I was appreciated for being motivated and hardworking. I worked sincerely on assigned tasks, improved my technical knowledge, and gained valuable exposure to real-time software development practices.</div>
 
             <br>
-            <div class="meta">• Tarcin Robotics • Current</div>
+            <div class="meta">• Artificial Intelligence & Data Science</div>
+            <div class="meta">Tarcin Robotic LLP,Madurai</div>
+            <div class="meta">Sep 2025-Present</div>
+            <br>
+            <div class="meta">Working on AI & DS projects involving research, development, and implementation of cutting-edge technologies.Collaborating with the team to complete assigned tasks and contribute to ongoing projects.Gaining hands-on experience in automation.</div>
+
             <br>
             <h4 style="margin-top:12px">LANGUAGES KNOWN</h4>
             <div class="meta">• English </div>
@@ -770,39 +866,12 @@ I successfully completed the JavaScript Training Program (April 2025), conducted
           </div>
 
         </section>
-
-        <!-- Right column: sidebar -->
-        <!-- <aside class="side">
-          <div class="card" style="position:sticky;top:24px">
-            <h4 style="margin:0">Contact</h4>
-            <div class="contact-info" style="margin-top:10px"> -->
-              <!-- Replace with your real contact info -->
-              <!-- <div class="contact-item"><strong>Email:</strong><span id="emailText">praveenasaravan2804@gmail.com</span></div>
-              <div class="contact-item"><strong>Phone:</strong><span>+91 9488717104</span></div>
-              <div class="contact-item"><strong>Location:</strong><span>Madurai, Tamil Nadu</span></div>
-              <div class="divider"></div>
-              <div style="display:flex;gap:8px;margin-top:10px">
-                <a class="btn" href="https://www.linkedin.com/in/praveena-saravanan-2a47a527a/">LinkedIn</a>
-                <a class="btn" href="https://github.com/praveena2804">GitHub</a>
-              </div>
-            </div>
-          </div> -->
-
-          <!-- <div class="card" style="margin-top:16px">
-            <h4 style="margin:0">Quick Skills</h4>
-            <div style="margin-top:10px;display:grid;grid-template-columns:repeat(2,1fr);gap:8px">
-              <div class="chip">Java</div>
-              <div class="chip">DSA</div>
-              <div class="chip">SQL</div>
-              <div class="chip">HTML</div>
-            </div>
-          </div> -->
-
+   
           <div id="resume" class="card" style="margin-top:16px">
             <!-- <h4 style="margin:0">Download</h4> -->
             <p class="meta" style="margin-top:8px;color:var(--muted)"></p>
             <div style="margin-top:8px">
-                <a href="https://drive.google.com/uc?export=download&id=1IedzBORgulj3qrD_MxWY2slBMwuUfwev" download>
+                <a href="https://drive.google.com/file/d/1mUFqezGj14YL98VWJ7TGvnWBNh4Shoid/view?usp=drive_link" download>
                     <button>Download CV</button>
                 </a>
             </div>
@@ -885,14 +954,5 @@ I successfully completed the JavaScript Training Program (April 2025), conducted
     })
   </script>
 
-  <!--
-    HOW TO USE:
-    1. Replace placeholder text (Your Name, title, email, projects) with your real details.
-    2. Add real links for GitHub/LinkedIn and update the 'View code' / 'Live demo' anchors.
-    3. To deploy: create a GitHub repo, push this file (index.html) and enable GitHub Pages, or deploy via Netlify/Vercel.
-    4. If you want a PDF resume download, put your resume in the project folder and set the href on #downloadCv to the file path.
-
-    NOTES: Everything is intentionally left simple and minimal so it's easy to customise.
-  -->
 </body>
 </html>
